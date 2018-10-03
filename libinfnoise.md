@@ -1,0 +1,1 @@
+libinfnoise interface description - wip
